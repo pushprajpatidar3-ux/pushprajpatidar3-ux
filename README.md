@@ -30,7 +30,7 @@ Architecting fast, security-hardened **AgriTech SaaS**, **AI Vision systems**, a
 | Project | Highlights | Tech Stack |
 | :--- | :--- | :--- |
 | **[MeraKhet Platform](https://github.com/pushprajpatidar3-ux/merakhet)** ([Live](https://www.mera-khet.store/)) | Production Indian AgriTech SaaS: 23 languages, live weather, mandi rates, Razorpay/Cashfree, strict crop Vision AI | Node.js, Vanilla JS, Vercel Blob, Gemini/OpenAI, Cloudflare Turnstile |
-| **[Personal Executive Portfolio](https://pushpraj.mera-khet.store/)** | Edge-deployed Cloudflare Worker portfolio with hardened HSTS, CSP & OWASP response headers | HTML5, CSS3, JavaScript, Cloudflare Workers |
+| **[Personal Executive Portfolio](https://github.com/pushprajpatidar3-ux/pushpraj-portfolio)** ([Live](https://pushpraj.mera-khet.store/)) | Edge-deployed Cloudflare Worker portfolio with hardened HSTS, CSP & OWASP response headers | HTML5, CSS3, JavaScript, Cloudflare Workers |
 | **AI Garbage Detection & Cleaning System** | Role-based civic waste computer-vision backend with 14 REST endpoints, 7 MySQL tables, and 3-role RBAC | Python, Flask, OpenCV, YOLO, MySQL, SQLAlchemy, Leaflet |
 | **Library Management System** | Academic OOP application managing books, student records, and issue/return workflows | OOP, Structured Data Management |
 
